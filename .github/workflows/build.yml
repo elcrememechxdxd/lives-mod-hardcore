@@ -1,0 +1,30 @@
+name: Compilar mod
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar el código
+        uses: actions/checkout@v4
+
+      - name: Instalar Java 8
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '8'
+
+      - name: Dar permiso de ejecución a gradlew
+        run: chmod +x ./gradlew
+
+      - name: Compilar (ForgeGradle descarga Forge y Minecraft aquí)
+        run: ./gradlew build --stacktrace
+
+      - name: Subir el .jar compilado
+        uses: actions/upload-artifact@v4
+        with:
+          name: lifesystem-jar
+          path: build/libs/*.jar
