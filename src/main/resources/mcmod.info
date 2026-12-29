@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "lifesystem",
+    "name": "Sistema de Vidas",
+    "description": "Sistema de vidas multijugador: cada jugador tiene vidas, muere definitivamente y pasa a espectador cuando se agotan, con un comando para regalar vidas y comandos de administrador.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "",
+    "updateUrl": "",
+    "authorList": ["Claude (Anthropic) para Lester"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
